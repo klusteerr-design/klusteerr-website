@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klusteerr | Premium Content & Video Editing Studio for Personal Brands</title>
+  <meta name="description"
+    content="Klusteerr is a luxury creative studio helping personal brands craft cinematic short-form, long-form content, thumbnails, motion graphics, and high-performance creator operations.">
+
+  <!-- Google Fonts: Inter & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons for Contacts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="src/style.css?v=4">
+</head>
+
+<body>
+
+  <!-- Floating Liquid-Glass Navbar -->
+  <nav class="navbar" id="main-navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        Klusteerr<span class="logo-dot">.</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#why-choose" class="nav-link">Why Us</a></li>
+        <li><a href="#join" class="nav-link">Join Klusteerr</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn-glass nav-cta-btn">Book A Discovery Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Video-Ready Stage) -->
+  <header class="hero-section">
+    <div class="hero-video-container">
+      <!-- To integrate your own background video later: un-comment the video block below and insert your mp4 source path -->
+      <!--
+      <video autoplay loop muted playsinline class="hero-video-bg">
+        <source src="showreel.mp4" type="video/mp4">
+      </video>
+      -->
+      <div class="hero-overlay"></div>
+
+      <!-- Layer 5: Ambient Drifting Lights -->
+      <div class="hero-ambient-light light-purple"></div>
+      <div class="hero-ambient-light light-cyan"></div>
+
+      <!-- Centered Radial Glow behind Headline -->
+      <div class="hero-center-glow"></div>
+
+      <!-- Layer 2: Editorial Guide Lines -->
+      <div class="hero-guide-lines">
+        <div class="hero-guide-line line-1"></div>
+        <div class="hero-guide-line line-2"></div>
+        <div class="hero-guide-line line-3"></div>
+        <div class="hero-guide-line line-4"></div>
+      </div>
+
+      <!-- Layer 3: Abstract Timeline Blocks -->
+      <div class="hero-timeline-blocks">
+        <div class="hero-timeline-block block-1"></div>
+        <div class="hero-timeline-block block-2"></div>
+        <div class="hero-timeline-block block-3"></div>
+      </div>
+
+      <!-- Layer 4: Slow Playhead -->
+      <div class="hero-playhead"></div>
+
+      <!-- Layer 1: Film Grain -->
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-content-container">
+      <h1 class="hero-headline animate-on-load">
+        <span class="headline-first-line">We create content that</span>
+        <span class="headline-second-line">
+          <span class="dynamic-word active">captures attention.</span>
+          <span class="dynamic-word">builds authority.</span>
+          <span class="dynamic-word">drives growth.</span>
+          <span class="dynamic-word">gets remembered.</span>
+          <span class="dynamic-word">tells stories.</span>
+        </span>
+      </h1>
+
+      <div class="hero-actions animate-on-load">
+        <a href="#contact" class="btn-primary">Book a Call</a>
+        <a href="#portfolio" class="btn-secondary">View Work</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Infinite Scrolling Marquee -->
+    <section class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>SHORT FORM</span> <span class="dot-sep">•</span>
+          <span>LONG FORM</span> <span class="dot-sep">•</span>
+          <span>THUMBNAILS</span> <span class="dot-sep">•</span>
+          <span>MOTION GRAPHICS</span> <span class="dot-sep">•</span>
+          <span>CONTENT SYSTEMS</span> <span class="dot-sep">•</span>
+        </div>
+        <!-- Duplicated content for seamless infinite loop -->
+        <div class="marquee-content" aria-hidden="true">
+          <span>SHORT FORM</span> <span class="dot-sep">•</span>
+          <span>LONG FORM</span> <span class="dot-sep">•</span>
+          <span>THUMBNAILS</span> <span class="dot-sep">•</span>
+          <span>MOTION GRAPHICS</span> <span class="dot-sep">•</span>
+          <span>CONTENT SYSTEMS</span> <span class="dot-sep">•</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span>SHORT FORM</span> <span class="dot-sep">•</span>
+          <span>LONG FORM</span> <span class="dot-sep">•</span>
+          <span>THUMBNAILS</span> <span class="dot-sep">•</span>
+          <span>MOTION GRAPHICS</span> <span class="dot-sep">•</span>
+          <span>CONTENT SYSTEMS</span> <span class="dot-sep">•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work (3D Carousel Portfolio) -->
+    <section id="portfolio" class="portfolio-section scroll-fade">
+      <div class="carousel-bg-glow">
+        <div class="glow-sphere glow-purple" id="carousel-glow-purple"></div>
+        <div class="glow-sphere glow-cyan" id="carousel-glow-cyan"></div>
+      </div>
+
+      <div class="section-header">
+        <span class="section-tag">FEATURED WORK</span>
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-subtitle">A curated selection of projects crafted for creators and personal brands.</p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="short-form">Short Form</button>
+        <button class="filter-btn" data-filter="long-form">Long Form</button>
+        <button class="filter-btn" data-filter="motion-graphics">Motion Graphics</button>
+        <button class="filter-btn" data-filter="thumbnails">Thumbnails</button>
+      </div>
+
+      <!-- 3D Carousel Component -->
+      <div class="carousel-viewport">
+        <!-- Navigation Controls: Left Arrow -->
+        <button class="carousel-btn prev-btn" id="carousel-prev" aria-label="Previous Project">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+            style="width: 20px; height: 20px;">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+
+        <div class="carousel-container" id="3d-carousel">
+
+          <!-- Card 1 (Short Form) -->
+          <div class="carousel-card" data-category="short-form" data-glow="rgba(168, 85, 247, 0.45)" data-index="0">
+            <div class="card-video-container">
+              <video loop muted playsinline class="card-video" preload="metadata">
+                <source
+                  src="https://assets.mixkit.co/videos/preview/mixkit-man-holding-a-video-camera-in-a-studio-41852-large.mp4"
+                  type="video/mp4">
+              </video>
+              <div class="video-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">Short Form</span>
+              <h3 class="card-title">Ali Abdaal Style Retainer</h3>
+              <p class="card-desc">High-retention edits designed for massive creator audience growth.</p>
+              <div class="card-chevron">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 (Motion Graphics) -->
+          <div class="carousel-card" data-category="motion-graphics" data-glow="rgba(0, 217, 255, 0.45)" data-index="1">
+            <div class="card-video-container">
+              <video loop muted playsinline class="card-video" preload="metadata">
+                <source
+                  src="https://assets.mixkit.co/videos/preview/mixkit-technological-network-connections-background-41589-large.mp4"
+                  type="video/mp4">
+              </video>
+              <div class="video-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">Motion Graphics</span>
+              <h3 class="card-title">Cyberpunk Brand Opener</h3>
+              <p class="card-desc">Dynamic 3D assets and animated intros for cutting-edge digital spaces.</p>
+              <div class="card-chevron">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 (Thumbnails) -->
+          <div class="carousel-card" data-category="thumbnails" data-glow="rgba(233, 75, 143, 0.45)" data-index="2">
+            <div class="card-video-container">
+              <video loop muted playsinline class="card-video" preload="metadata">
+                <source
+                  src="https://assets.mixkit.co/videos/preview/mixkit-neon-light-from-a-camera-lens-41712-large.mp4"
+                  type="video/mp4">
+              </video>
+              <div class="video-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">Thumbnails</span>
+              <h3 class="card-title">High-CTR Click Systems</h3>
+              <p class="card-desc">Psychologically optimized visuals designed to maximize CTR.</p>
+              <div class="card-chevron">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 (Long Form) -->
+          <div class="carousel-card" data-category="long-form" data-glow="rgba(168, 85, 247, 0.45)" data-index="3">
+            <div class="card-video-container">
+              <video loop muted playsinline class="card-video" preload="metadata">
+                <source
+                  src="https://assets.mixkit.co/videos/preview/mixkit-light-streaks-of-digital-information-41595-large.mp4"
+                  type="video/mp4">
+              </video>
+              <div class="video-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">Long Form</span>
+              <h3 class="card-title">Creator Documentary Series</h3>
+              <p class="card-desc">Engaging storytelling and premium pacing for episodic video series.</p>
+              <div class="card-chevron">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 (Short Form) -->
+          <div class="carousel-card" data-category="short-form" data-glow="rgba(233, 75, 143, 0.45)" data-index="4">
+            <div class="card-video-container">
+              <video loop muted playsinline class="card-video" preload="metadata">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-background-1611-large.mp4"
+                  type="video/mp4">
+              </video>
+              <div class="video-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">Short Form</span>
+              <h3 class="card-title">Interactive TikTok System</h3>
+              <p class="card-desc">Cinematic transitions and sound design that hook viewers instantly.</p>
+              <div class="card-chevron">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Navigation Controls: Right Arrow -->
+        <button class="carousel-btn next-btn" id="carousel-next" aria-label="Next Project">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+            style="width: 20px; height: 20px;">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
+
+        <!-- Navigation Indicators (Dots) -->
+        <div class="carousel-controls">
+          <div class="carousel-dots" id="carousel-indicators">
+            <!-- Programmatically populated indicators -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section scroll-fade">
+      <div class="section-header">
+        <span class="section-tag">SERVICES</span>
+        <h2 class="section-title">Creative Capabilities</h2>
+        <p class="section-subtitle">A high-end studio ecosystem supporting all stages of creator brand expression.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Category 1: Video Content -->
+        <div class="service-card glass-card">
+          <div class="service-card-glow-bg purple"></div>
+          <div class="service-icon"><i class="fa-solid fa-film"></i></div>
+          <h3 class="service-category-title">Video Content</h3>
+          <ul class="service-list">
+            <li>
+              <strong>Short Form Editing</strong>
+              <p>Viral shorts, reels, and TikToks designed for high average viewer duration.</p>
+            </li>
+            <li>
+              <strong>Long Form Editing</strong>
+              <p>Engaging YouTube videos built with premium pacing, assets, and narratives.</p>
+            </li>
+            <li>
+              <strong>Podcast Editing</strong>
+              <p>Multi-cam switching, visual enhancers, sound leveling, and audio distribution.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Category 2: Visual Assets -->
+        <div class="service-card glass-card">
+          <div class="service-card-glow-bg cyan"></div>
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="service-category-title">Visual Assets</h3>
+          <ul class="service-list">
+            <li>
+              <strong>Thumbnail Design</strong>
+              <p>Psychologically optimized click-magnets tailored to your specific audience.</p>
+            </li>
+            <li>
+              <strong>Social Media Creatives</strong>
+              <p>Premium carousels, text assets, and graphics supporting your brand identity.</p>
+            </li>
+            <li>
+              <strong>Poster Design</strong>
+              <p>High-end event art, course templates, and digital drop announcements.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Category 3: Content Systems -->
+        <div class="service-card glass-card">
+          <div class="service-card-glow-bg accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+          <h3 class="service-category-title">Content Systems</h3>
+          <ul class="service-list">
+            <li>
+              <strong>Content Repurposing</strong>
+              <p>Slicing 1 hour of long-form video into 10+ high-impact short-form assets.</p>
+            </li>
+            <li>
+              <strong>Workflow Optimization</strong>
+              <p>Streamlined cloud assets, templates, and review portals to save hours.</p>
+            </li>
+            <li>
+              <strong>Creator Operations</strong>
+              <p>End-to-end management of assets, uploads, metadata, and analytics.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Klusteerr Section -->
+    <section id="why-choose" class="why-section scroll-fade">
+      <div class="section-header">
+        <span class="section-tag">WHY KLUSTEERR</span>
+        <h2 class="section-title">Why Brands Choose Klusteerr</h2>
+        <p class="section-subtitle">We merge professional creative standards with creator operations.</p>
+      </div>
+
+      <div class="why-grid">
+        <!-- Card 1 -->
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Creator-First Approach</h3>
+          <p>We study your speaking style, tone, and personal values to ensure the editing feels natural and authentic
+            to your voice.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Retention-Focused Editing</h3>
+          <p>Every cut, text pop, and sound design is structured with watch time metrics in mind. No dead space, just
+            constant engagement.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Fast Turnaround</h3>
+          <p>Strict schedules and review portals ensure you get your content in record time without quality slippage.
+          </p>
+        </div>
+        <!-- Card 4 -->
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Scalable Content Systems</h3>
+          <p>We provide full creative pipelines that allow personal brands to scale output from 1 post a week to daily
+            distribution.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Klusteerr Section -->
+    <section id="meet" class="meet-section scroll-fade">
+      <div class="meet-container glass-card">
+        <div class="meet-glow-purple"></div>
+        <div class="meet-glow-cyan"></div>
+
+        <div class="meet-content">
+          <span class="section-tag">MEET THE STUDIO</span>
+          <h2>A Growing Creative Studio</h2>
+          <p>Klusteerr helps creators and personal brands transform ideas into content that drives attention,
+            engagement, and growth.</p>
+          <p class="meet-subtext">We are not a traditional marketing agency or a single freelancer portfolio. We are a
+            collective of elite editors, thumbnail scientists, and system architects. By placing quality and
+            storytelling at the center of everything, we ensure that your brand looks professional and commands premium
+            rates.</p>
+        </div>
+
+        <div class="meet-visual">
+          <div class="studio-pipeline-mockup">
+            <div class="pipeline-node active">
+              <span class="node-icon"><i class="fa-solid fa-lightbulb"></i></span>
+              <span class="node-label">Idea Draft</span>
+            </div>
+            <div class="pipeline-connector active"></div>
+            <div class="pipeline-node active">
+              <span class="node-icon"><i class="fa-solid fa-clapperboard"></i></span>
+              <span class="node-label">Raw Footage</span>
+            </div>
+            <div class="pipeline-connector active"></div>
+            <div class="pipeline-node active animate-pulse-glow">
+              <span class="node-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+              <span class="node-label">Klusteerr Polish</span>
+            </div>
+            <div class="pipeline-connector"></div>
+            <div class="pipeline-node">
+              <span class="node-icon"><i class="fa-solid fa-rocket"></i></span>
+              <span class="node-label">Viral Release</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Klusteerr Section -->
+    <section id="join" class="join-section scroll-fade">
+      <div class="join-container glass-card">
+        <div class="join-glow-accent"></div>
+
+        <div class="join-body">
+          <h2 class="join-title">Join Klusteerr</h2>
+          <p class="join-subtitle">We're always looking for talented editors, designers, and creatives who care about
+            storytelling and quality.</p>
+          <button class="btn-glass-large" id="apply-btn">Apply Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-fade">
+      <div class="section-header">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="section-title">Let's Build Something Worth Watching</h2>
+        <p class="section-subtitle">Ready to supercharge your personal brand? Choose your preferred way to contact us
+          below.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Option 1: Discovery Call -->
+        <a href="https://calendly.com/" target="_blank" rel="noopener noreferrer"
+          class="contact-card highlight-card clickable-card">
+          <div class="contact-card-icon"><i class="fa-solid fa-calendar-days"></i></div>
+          <h3>Discovery Call</h3>
+          <p>Book a 15-minute introductory video call to discuss your creative pipeline and how we can support you.</p>
+          <span class="btn-contact-gradient" style="white-space: nowrap;">Book A Call</span>
+        </a>
+
+        <!-- Option 2: Email -->
+        <a href="mailto:klusteerr@gmail.com" class="contact-card clickable-card">
+          <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3>Email Us</h3>
+          <p>Prefer classic communication? Send us an inquiry details sheet via email.</p>
+          <span class="contact-link">klusteerr@gmail.com <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <!-- Option 3: X (Twitter) -->
+        <a href="https://x.com/klusteerr" target="_blank" rel="noopener noreferrer" class="contact-card clickable-card">
+          <div class="contact-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"
+              style="width: 1em; height: 1em; display: inline-block; vertical-align: middle;">
+              <path
+                d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z" />
+            </svg>
+          </div>
+          <h3>X (Twitter)</h3>
+          <p>Follow us, send a message, or reach out on X. We reply as soon as we can.</p>
+          <span class="contact-link">@klusteerr <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <!-- Option 4: Reddit -->
+        <a href="https://www.reddit.com/user/Klusteerr/" target="_blank" rel="noopener noreferrer"
+          class="contact-card clickable-card">
+          <div class="contact-card-icon"><i class="fa-brands fa-reddit"></i></div>
+          <h3>Reddit</h3>
+          <p>Check out our discussions, behind-the-scenes, and community posts on Reddit.</p>
+          <span class="contact-link">r/klusteerr <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <!-- Option 5: Instagram -->
+        <a href="https://www.instagram.com/klusteerr?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+          target="_blank" rel="noopener noreferrer" class="contact-card clickable-card">
+          <div class="contact-card-icon"><i class="fa-brands fa-instagram"></i></div>
+          <h3>Instagram</h3>
+          <p>Check out our behind-the-scenes content and send us a direct message.</p>
+          <span class="contact-link">@klusteerr <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Premium Recruitment Modal Dialogue -->
+  <div class="modal-backdrop" id="application-modal">
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close recruitment modal">&times;</button>
+      <div class="modal-header">
+        <h2>Join the Creative Ranks</h2>
+        <p>Send us your portfolio to apply as an editor, designer, or animator.</p>
+      </div>
+      <form id="recruitment-form">
+        <div class="form-group">
+          <label for="applicant-name">Full Name</label>
+          <input type="text" id="applicant-name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label for="applicant-email">Email Address</label>
+          <input type="email" id="applicant-email" required placeholder="john@example.com">
+        </div>
+        <div class="form-group">
+          <label for="applicant-role">Primary Skillset</label>
+          <select id="applicant-role" required>
+            <option value="" disabled selected>Select your specialization</option>
+            <option value="short-form">Short Form Video Editor</option>
+            <option value="long-form">Long Form Video Editor</option>
+            <option value="thumbnail">Thumbnail Designer</option>
+            <option value="motion-graphics">Motion Graphics Artist</option>
+            <option value="operations">Content Operations / Producer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="applicant-portfolio">Portfolio / Showreel URL</label>
+          <input type="url" id="applicant-portfolio" required
+            placeholder="https://vimeo.com/..., https://youtube.com/...">
+        </div>
+        <div class="form-group">
+          <label for="applicant-note">Brief Pitch (Tell us why you care about quality storytelling)</label>
+          <textarea id="applicant-note" rows="4" placeholder="I care about video editing because..."></textarea>
+        </div>
+
+        <div class="conic-btn-wrapper" style="margin-top: 1.5rem; width: 100%;">
+          <button type="submit" class="btn-conic" style="border: none; width: 100%; cursor: pointer;">
+            <span class="btn-conic-inner" style="justify-content: center;">Submit Application</span>
+          </button>
+        </div>
+      </form>
+      <div class="modal-success-msg" id="modal-success">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Application Received!</h3>
+        <p>We review portfolios weekly and will be in touch if your style aligns with our studio goals.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        Klusteerr<span class="logo-dot">.</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Klusteerr Studio. All rights reserved. Crafting content people actually watch.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.0/dist/umd/supabase.min.js"></script>
+  <script type="module" src="/src/main.js"></script>
+  <!-- Vercel Deployment Trigger -->
+</body>
+
+</html>
