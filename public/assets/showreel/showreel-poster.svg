@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <!-- Background Radial Gradients -->
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#12101e" />
+      <stop offset="50%" stop-color="#0a0a0f" />
+      <stop offset="100%" stop-color="#050507" />
+    </radialGradient>
+    <radialGradient id="purpleFlare" cx="35%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#a855f7" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanFlare" cx="65%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#00d9ff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#00d9ff" />
+    </linearGradient>
+    <!-- Film Grain Grid Overlay -->
+    <pattern id="filmGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.02" />
+    </pattern>
+  </defs>
+
+  <!-- Deep Obsidian Canvas -->
+  <rect width="1920" height="1080" fill="url(#bgGlow)" />
+  <rect width="1920" height="1080" fill="url(#purpleFlare)" />
+  <rect width="1920" height="1080" fill="url(#cyanFlare)" />
+  <rect width="1920" height="1080" fill="url(#filmGrid)" />
+
+  <!-- Soft Timeline Horizontal Grid Guides -->
+  <line x1="160" y1="280" x2="1760" y2="280" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="8 8" />
+  <line x1="160" y1="800" x2="1760" y2="800" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="8 8" />
+
+  <!-- Viewfinder Aesthetic Corner Marks -->
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" fill="none">
+    <path d="M 120 160 L 120 120 L 160 120" />
+    <path d="M 1800 120 L 1760 120 L 1800 120 L 1800 160" />
+    <path d="M 120 920 L 120 960 L 160 960" />
+    <path d="M 1800 920 L 1800 960 L 1760 960" />
+  </g>
+
+  <!-- Center Branded Monogram Stage -->
+  <g transform="translate(960, 500)">
+    <!-- Outer Ambient Glow Ring -->
+    <circle r="110" fill="none" stroke="url(#ringGrad)" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="14 10" />
+    <circle r="88" fill="#0d0d14" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5" />
+    <!-- Monogram K -->
+    <text x="0" y="24" font-family="'Montserrat', 'Inter', -apple-system, sans-serif" font-size="68" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">K</text>
+  </g>
+
+  <!-- Typography Brand & Title -->
+  <text x="960" y="670" font-family="'Montserrat', 'Inter', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="8">KLUSTEERR</text>
+  <text x="960" y="705" font-family="'Inter', sans-serif" font-size="14" font-weight="600" fill="#a1a1aa" text-anchor="middle" letter-spacing="4">AGENCY SHOWREEL 2026</text>
+
+  <!-- Framing Aspect Ratio & TC Metadata Tags -->
+  <text x="180" y="150" font-family="'Courier New', monospace" font-size="14" font-weight="700" fill="#a855f7" letter-spacing="2">4K UHD | 2.39:1 SCOPE</text>
+  <text x="1740" y="150" font-family="'Courier New', monospace" font-size="14" font-weight="700" fill="#00d9ff" text-anchor="end" letter-spacing="2">TC 00:00:00:00</text>
+</svg>
